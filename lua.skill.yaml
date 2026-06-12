@@ -1,0 +1,19 @@
+agent:
+  agentId: baseAgent_agent-1781268188428-2kd8y
+  orgId: e4379a1e-a8b9-492a-9e1c-5513a265eb3e
+skills:
+  - name: event-booking-ops
+    skillId: a90a50a3-32b0-4e5d-ad9f-cbf98b445fc6
+    version: 1.0.7
+webhooks: []
+jobs:
+  - jobId: e25a1172-9644-49fc-b199-5c4a4e9c74ed
+    name: release-expired-holds
+    version: 1.0.7
+preprocessors: []
+postprocessors: []
+mcpServers: []
+backup:
+  activeVersion: 7
+  lastHash: f6c7ed101a10a90cd85b151a74dd38911d757efbc7b35ddd10ad03a43fb3364c
+  lastPushedAt: '2026-06-12T18:01:31.139Z'

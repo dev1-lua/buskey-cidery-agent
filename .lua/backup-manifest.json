@@ -1,0 +1,78 @@
+{
+  "lastHash": "f6c7ed101a10a90cd85b151a74dd38911d757efbc7b35ddd10ad03a43fb3364c",
+  "lastPushedAt": "2026-06-12T18:01:31.139Z",
+  "files": [
+    {
+      "relativePath": "env.example",
+      "hash": "52b0d24e562573b9"
+    },
+    {
+      "relativePath": "handoff.md",
+      "hash": "1e749e5dc1c54acb"
+    },
+    {
+      "relativePath": "lua.skill.yaml",
+      "hash": "10f604471ddc72c2"
+    },
+    {
+      "relativePath": "package.json",
+      "hash": "92fc097d89213fd4"
+    },
+    {
+      "relativePath": "QUICKSTART.md",
+      "hash": "31e631fd64512cd1"
+    },
+    {
+      "relativePath": "README.md",
+      "hash": "2ca2d2b3168e75e5"
+    },
+    {
+      "relativePath": "src/index.ts",
+      "hash": "520af1ef1c76c95a"
+    },
+    {
+      "relativePath": "src/jobs/releaseExpiredHolds.ts",
+      "hash": "baeb76f5f644a2a7"
+    },
+    {
+      "relativePath": "src/lib/email.ts",
+      "hash": "c7e5f468caf597ae"
+    },
+    {
+      "relativePath": "src/lib/googleCalendar.ts",
+      "hash": "8d4d5e726ae64f65"
+    },
+    {
+      "relativePath": "src/lib/shopify.ts",
+      "hash": "ec5e602176021469"
+    },
+    {
+      "relativePath": "src/skills/booking.skill.ts",
+      "hash": "b7cda78fb8036571"
+    },
+    {
+      "relativePath": "src/skills/tools/CheckAvailabilityTool.ts",
+      "hash": "ad30687bc3917533"
+    },
+    {
+      "relativePath": "src/skills/tools/ConfirmBookingTool.ts",
+      "hash": "055032a99a9dddbf"
+    },
+    {
+      "relativePath": "src/skills/tools/CreateHoldWithPaymentLinkTool.ts",
+      "hash": "143ab572f9fc1086"
+    },
+    {
+      "relativePath": "src/skills/tools/EmailPaymentLinkTool.ts",
+      "hash": "7c65573955b72893"
+    },
+    {
+      "relativePath": "src/skills/tools/SendEscalationEmailTool.ts",
+      "hash": "6cfdf30fb1d6b683"
+    },
+    {
+      "relativePath": "tsconfig.json",
+      "hash": "748d6fffca1cc9ce"
+    }
+  ]
+}
